@@ -185,8 +185,8 @@ function BrandMark({ inverse = false }: { inverse?: boolean }) {
         K<span>.</span>K
       </span>
       <span className="brand-name-wrap">
-        <span className="brand-name">K.K interior</span>
-        <span className="brand-caption">TURNKEY INTERIORS</span>
+        <span className="brand-name">K.K INTERIORS</span>
+        <span className="brand-caption">KAMLESH KUMAR INTERIORS</span>
       </span>
     </a>
   );
