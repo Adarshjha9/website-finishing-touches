@@ -1,0 +1,16 @@
+{
+  "source": "code-archive",
+  "archive": "thoughtful-interior-studio-main.zip",
+  "capabilities": [
+    { "capability": "application code", "source": "uploaded TanStack Start website archive", "outcome": "migrate", "status": "in_progress", "next_action": "Bring the supplied studio page, styling, configuration, metadata, and tests into the new Lovable app." },
+    { "capability": "schema and database", "source": "none detected", "outcome": "not_applicable", "status": "not_applicable", "next_action": "The supplied website is static and has no app-owned data store." },
+    { "capability": "records", "source": "none detected", "outcome": "not_applicable", "status": "not_applicable", "next_action": "No application record export is present or needed for this static marketing site." },
+    { "capability": "authentication and authorization", "source": "none detected", "outcome": "not_applicable", "status": "not_applicable", "next_action": "The supplied site has no user accounts or private areas." },
+    { "capability": "uploaded file bytes", "source": "archive contains source code and remote image URLs; no local project media found", "outcome": "migrate_source_only", "status": "pending_verification", "next_action": "Use the supplied interior-photo URLs and verify that they load in the preview." },
+    { "capability": "external providers", "source": "call, WhatsApp, email, Instagram, Google review, and Google Maps links in supplied code; contact/profile values are blank", "outcome": "preserve_existing_links", "status": "pending_business_details", "next_action": "Keep missing contact and profile actions unavailable until the owner supplies real details; verify Maps and external links in preview." },
+    { "capability": "public endpoints, callbacks, webhooks, and schedules", "source": "none detected", "outcome": "not_applicable", "status": "not_applicable", "next_action": "No server-side endpoints or scheduled work are present in the supplied site." },
+    { "capability": "secrets", "source": "none detected", "outcome": "not_applicable", "status": "not_applicable", "next_action": "No secret values or required secret names were found." },
+    { "capability": "cutover", "source": "no published URL or custom domain supplied", "outcome": "pending", "status": "pending", "next_action": "Verify the preview first; publishing and domain setup remain separate." },
+    { "capability": "verification", "source": "new Lovable preview", "outcome": "verify", "status": "pending", "next_action": "Check build output, hero and page sections, gallery and service filters, form validation, and available contact actions in the running preview." }
+  ]
+}
